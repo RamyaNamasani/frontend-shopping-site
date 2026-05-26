@@ -1,0 +1,270 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  margin: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Inter", sans-serif;
+}
+#logo,h1,h2 {
+  font-family: "Cormorant Garamond", serif;
+}
+nav{
+ position: sticky;
+height: 100px;
+display: flex;
+top: 0px;
+z-index: 100;
+background-color: #fff;
+}
+#nav_one{
+  flex-basis: 20%;
+  display: flex;
+  justify-content: flex-end;
+ align-items: center;
+
+}
+#nav_two{
+   flex-basis: 60%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 50px;
+}
+#nav_two>a{
+  font-size: 20px;
+   text-decoration: none;
+   color:black;
+   position: relative;
+}
+#nav_two>a::after{
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0%;
+  border-bottom: 2px solid rgba(255, 0, 140, 0.824);
+  transition: width 0.5s;
+}
+#nav_two>a:hover::after{
+  width: 100%;
+}
+#nav_three{
+flex-basis: 20%;
+display: flex;
+align-items: center;
+justify-content: center;
+position: relative;
+gap: 40px;
+}
+#nav_three>i{
+  font-size: 25px;
+}
+#cart_quantity{
+    background-color: rgba(12, 1, 5, 0.776);
+    height: 20px;
+    width: 20px;
+    color: white;
+    border-radius: 50%;
+    font-size: 14px;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 20px;
+    left: 82px;
+}
+#cart_price{
+  font-size: 20px;
+  font-weight: 600;
+}
+/* --------------PRODUCT-PAGE------------------ */
+#products_first_page{
+  height: 50vh;
+  background-color: rgb(255,0,136);
+  color: rgba(23, 21, 21, 0.811);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+}
+#products_first_page>h1{
+  font-size: 80px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.699);
+}
+#products_first_page>p{
+  font-size: 16px;
+}
+#products_second_page{
+  padding: 40px 100px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#products_second_page>input{
+  height: 40px;
+  width: 300px;
+  padding-left: 20px;
+  border-radius: 20px;
+  border: 1px solid rgb(255,0,136);
+}
+/* SUNGLASSES CONTAINER */
+#sunglasses_container{
+  margin-top: 50px;
+}
+#sunglasses_container>h1{
+  padding: 10px 20px;
+  margin: 20px 40px;
+  font-size: 50px;
+  border-left: 10px solid rgb(255,0,136);
+}
+.products_container{
+  display: flex;
+  flex-wrap: wrap;
+   gap: 20px;
+  justify-content: center;
+   
+}
+.product_card{
+  border-radius: 10px;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  box-shadow: rgba(0,0,0,0.24) 0px 3px 8px;
+   flex-basis: 25%;
+
+
+}
+.product_card>img{
+  height: 200px;
+  width: 100%;
+  border-radius: 10px;
+}
+.card_details{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 0px 20px;
+}
+.card_details1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.minus_btn,
+.plus_btn{
+  height: 25px;
+  width: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #222;
+  color: white;
+  border-radius: 50%;
+}
+.card_details2>p{
+  height: 32px;
+  width: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: black;
+  color: white;
+  font-weight: 250px;
+ border-radius: 50%;
+}
+
+/* WATCH CONTAINER */
+#watches_container{
+  margin-top: 50px;
+}
+#watches_container>h1{
+  padding: 10px 20px;
+  margin: 20px 40px;
+  font-size: 50px;
+  border-left: 10px solid rgb(255,0,136);
+}
+
+/* JACKET CONTAINER */
+#jackets_container{
+   margin-top: 50px;
+}
+#jackets_container>h1{
+   padding: 10px 20px;
+  margin: 20px 40px;
+  font-size: 50px;
+  border-left: 10px solid rgb(255,0,136);
+
+}
+footer{
+  height: 60px;
+  width: 100%;
+ flex-basis: 15%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+ background-color: rgb(255,0,136);
+border-top: 1px solid rgba(89, 90, 104, 0.263);
+font-size: 22px;
+}
+
+
+/* SIDEBAR Container */
+#sidebar_container{
+  height: 100vh;
+  width:350px;
+  background-color: white;
+  right:-350px;
+  position: fixed;
+  z-index: 1000;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  transition:  all 0.5s 0s ease;
+border-top-left-radius: 15px;
+ border-bottom-left-radius: 15px;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+#sidebar1{
+  
+  border-bottom: 1px solid rgba(0, 0, 0, 0.267);
+ display: flex;
+  flex-basis: 15%;
+  justify-content:space-between;
+  padding: 0px 20px;
+  align-items: center;
+}
+#sidebar2{
+  border: 1px solid rgba(0, 0, 0, 0.267);
+   flex-basis: 70%;
+  justify-content:space-between;
+  padding: 0px 20px;
+  align-items: center;
+}
+#sidebar3{
+  border-top: 1px solid rgba(0, 0, 0, 0.267);
+   display: flex;
+   flex-direction: column;
+   flex-basis: 15%;
+   justify-content:center;
+  padding: 0px 20px;
+  align-items: center;
+  gap: 10px;
+}
+#sidebar3>button{
+  background-color:rgb(255,0,136);
+  color: white;
+  width: 90%;
+  border: none;
+  border-radius: 10px ;
+  padding:10px 0px;
+  font-weight: 250px;
+}
